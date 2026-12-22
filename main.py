@@ -2,8 +2,8 @@ import os
 
 TEXT = (
     "Fry 1 egg in 2 tsp hot oil, medium-high, 90 sec till edges lace, "
-    "yolk runny; splash 2 tsp soy sauce round pan edge 10 sec to "
-    "caramelize; serve on 150g rice, break yolk as sauce: crisp, salty, silky.\n"
+    "then splash 2 tsp soy sauce round the pan edge for 10 sec. "
+    "It caramelizes on the crisp white; yolk stays silky.\n"
 )
 
 os.makedirs("/output", exist_ok=True)
